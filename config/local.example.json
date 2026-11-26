@@ -1,0 +1,11 @@
+{
+  "host": "your-machine",
+  "steam_appid": 977400,
+  "install_dir": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Cell to Singularity",
+  "save_dir": "C:\\Users\\<you>\\AppData\\LocalLow\\Computer Lunch\\Cell to Singularity",
+  "managed_dir": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Cell to Singularity\\CellToSingularity_Data\\Managed",
+  "sample_save_dir": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Cell to Singularity\\CellToSingularity_Data\\StreamingAssets",
+  "python": "python",
+  "protected_save": true,
+  "notes": "Copy this file to config/local.json and adjust paths. local.json is gitignored and must not be committed. The save dir holds your own progress; survey code only reads size/mtime/hash."
+}

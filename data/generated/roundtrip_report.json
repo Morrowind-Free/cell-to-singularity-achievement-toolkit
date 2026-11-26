@@ -1,0 +1,47 @@
+{
+  "roundtrip_engine": "dnbflib DNBFDocument.to_bytes() 解析后原样重建",
+  "graph_engine": "nrbf.loads 还原纯 Python 对象图",
+  "all_identical": true,
+  "files": [
+    {
+      "file": "NewBeyond.gd",
+      "size": 399453,
+      "sha256": "aae7d68a520216cbbb761bbd503f03caf9ae9f5a9f2bcdf979addd926ddb4c83",
+      "rebuilt_size": 399453,
+      "rebuilt_sha256": "aae7d68a520216cbbb761bbd503f03caf9ae9f5a9f2bcdf979addd926ddb4c83",
+      "roundtrip_identical": true
+    },
+    {
+      "file": "NewMeso.gd",
+      "size": 266385,
+      "sha256": "378fa21852e8279ecb82c819ec22fab7f3300c99fa489dd8ff77a4cb600bcdeb",
+      "rebuilt_size": 266385,
+      "rebuilt_sha256": "378fa21852e8279ecb82c819ec22fab7f3300c99fa489dd8ff77a4cb600bcdeb",
+      "roundtrip_identical": true
+    },
+    {
+      "file": "NewPlayer.gd",
+      "size": 200700,
+      "sha256": "c2fc31185f248db65165bb28e1e5a6d126872854b4b65ce9e9d4b497ba8ed598",
+      "rebuilt_size": 200700,
+      "rebuilt_sha256": "c2fc31185f248db65165bb28e1e5a6d126872854b4b65ce9e9d4b497ba8ed598",
+      "roundtrip_identical": true
+    },
+    {
+      "file": "press_save_late.gd",
+      "size": 407956,
+      "sha256": "e319a8b0f2db2e4e3d8cf3a8d1e540b4819ab4f6eddcba7e4fdf53c7833a1454",
+      "rebuilt_size": 407956,
+      "rebuilt_sha256": "e319a8b0f2db2e4e3d8cf3a8d1e540b4819ab4f6eddcba7e4fdf53c7833a1454",
+      "roundtrip_identical": true
+    },
+    {
+      "file": "press_save_mid.gd",
+      "size": 407374,
+      "sha256": "9f463b6f7d6b74fd2d03791cddc33bb1f07080b4d2f01d6c829f438cba120580",
+      "rebuilt_size": 407374,
+      "rebuilt_sha256": "9f463b6f7d6b74fd2d03791cddc33bb1f07080b4d2f01d6c829f438cba120580",
+      "roundtrip_identical": true
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "asset_file": "CellToSingularity_Data\\sharedassets1.assets",
+  "anchor_offset": 5578080,
+  "entries": {
+    "ach_mammalogist": {
+      "origin": "item_feliformes",
+      "req_keys": [
+        "item_feliformes",
+        "item_feliformes"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQEg",
+      "decoded_fields": [
+        18
+      ],
+      "located_in_asset": true
+    },
+    "ach_mammal_master": {
+      "origin": "ac_feliformes_5",
+      "req_keys": [
+        "ac_feliformes_5",
+        "ac_monotrmes_5",
+        "ac_cetaceans_5",
+        "ac_caniformes_5",
+        "ac_marsupials_5",
+        "ac_ungulates_5",
+        "ac_glires_5"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQAw",
+      "decoded_fields": [
+        3
+      ],
+      "located_in_asset": true
+    },
+    "ach_herpetologist": {
+      "origin": "item_snakes",
+      "req_keys": [
+        "item_snakes",
+        "item_snakes"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQIQ",
+      "decoded_fields": [
+        33
+      ],
+      "located_in_asset": true
+    },
+    "ach_reptile_research": {
+      "origin": "ac_snake_5",
+      "req_keys": [
+        "ac_snake_5",
+        "ac_lizard_5",
+        "ac_croco_5",
+        "ac_turtle_5"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQCg",
+      "decoded_fields": [
+        10
+      ],
+      "located_in_asset": true
+    },
+    "ach_ornithologist": {
+      "origin": "item_neoaves",
+      "req_keys": [
+        "item_neoaves",
+        "item_neoaves"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQCA",
+      "decoded_fields": [
+        8
+      ],
+      "located_in_asset": true
+    },
+    "ach_bird_brain": {
+      "origin": "ac_neoaves_5",
+      "req_keys": [
+        "ac_neoaves_5",
+        "ac_paleo_5",
+        "ac_anseri_5",
+        "ac_gallif_5"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQFA",
+      "decoded_fields": [
+        20
+      ],
+      "located_in_asset": true
+    },
+    "ach_frog_friend": {
+      "origin": "item_amphibians",
+      "req_keys": [
+        "item_amphibians",
+        "item_amphibians"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQHA",
+      "decoded_fields": [
+        28
+      ],
+      "located_in_asset": true
+    },
+    "ach_stick_stone": {
+      "origin": "tech_stonehenge",
+      "req_keys": [
+        "tech_stonehenge",
+        "tech_stonehenge"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQIA",
+      "decoded_fields": [
+        32
+      ],
+      "located_in_asset": true
+    },
+    "ach_hit_hay": {
+      "origin": "tech_catalhoyuk",
+      "req_keys": [
+        "tech_catalhoyuk",
+        "tech_catalhoyuk"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQGg",
+      "decoded_fields": [
+        26
+      ],
+      "located_in_asset": true
+    },
+    "ach_rise_civ": {
+      "origin": "tech_ziggurat",
+      "req_keys": [
+        "tech_ziggurat",
+        "tech_ziggurat"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQFQ",
+      "decoded_fields": [
+        21
+      ],
+      "located_in_asset": true
+    },
+    "ach_heart_iron": {
+      "origin": "tech_parthenon",
+      "req_keys": [
+        "tech_parthenon",
+        "tech_parthenon"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQGQ",
+      "decoded_fields": [
+        25
+      ],
+      "located_in_asset": true
+    },
+    "ach_stuck_middle": {
+      "origin": "tech_rapa_nui",
+      "req_keys": [
+        "tech_rapa_nui",
+        "tech_rapa_nui"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQHg",
+      "decoded_fields": [
+        30
+      ],
+      "located_in_asset": true
+    },
+    "ach_wish_star": {
+      "origin": "stat_finished_constellation",
+      "req_keys": [
+        "stat_finished_constellation"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQEw",
+      "decoded_fields": [
+        19
+      ],
+      "located_in_asset": true
+    },
+    "ach_zodiac": {
+      "origin": "stat_finished_constellation",
+      "req_keys": [
+        "stat_finished_constellation"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQGw",
+      "decoded_fields": [
+        27
+      ],
+      "located_in_asset": true
+    },
+    "ach_starry_night": {
+      "origin": "stat_beyond_rank",
+      "req_keys": [
+        "stat_beyond_rank"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQFg",
+      "decoded_fields": [
+        22
+      ],
+      "located_in_asset": true
+    },
+    "ach_second_earth": {
+      "origin": "stat_beyond_rank",
+      "req_keys": [
+        "stat_beyond_rank"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQJQ",
+      "decoded_fields": [
+        37
+      ],
+      "located_in_asset": true
+    },
+    "ach_nebulous": {
+      "origin": "stat_beyond_rank",
+      "req_keys": [
+        "stat_beyond_rank"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQCw",
+      "decoded_fields": [
+        11
+      ],
+      "located_in_asset": true
+    },
+    "ach_dark_heart": {
+      "origin": "stat_beyond_rank",
+      "req_keys": [
+        "stat_beyond_rank"
+      ],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQFw",
+      "decoded_fields": [
+        23
+      ],
+      "located_in_asset": true
+    },
+    "ach_new_reality": {
+      "origin": null,
+      "req_keys": [],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQHQ",
+      "decoded_fields": [
+        29
+      ],
+      "located_in_asset": true
+    },
+    "ach_time_chamber": {
+      "origin": null,
+      "req_keys": [],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQKQ",
+      "decoded_fields": [
+        41
+      ],
+      "located_in_asset": true
+    },
+    "ach_edge_reality": {
+      "origin": null,
+      "req_keys": [],
+      "reqs_truncated": false,
+      "blob": "CgkIxOmNjcMIEAIQAg",
+      "decoded_fields": [
+        2
+      ],
+      "located_in_asset": true
+    },
+    "ab_edge": {
+      "origin": null,
+      "req_keys": [],
+      "reqs_truncated": false,
+      "blob": null,
+      "decoded_fields": [],
+      "located_in_asset": true
+    },
+    "ab_end": {
+      "origin": null,
+      "req_keys": [],
+      "reqs_truncated": false,
+      "blob": null,
+      "decoded_fields": [],
+      "located_in_asset": true
+    },
+    "ach_mollusc": {
+      "origin": "item_mollusc",
+      "req_keys": [
+        "item_mollusc",
+        "item_mollusc",
+        "item_moon",
+        "item_earth",
+        "item_eukayoitc_cell",
+        "item_error",
+        "item_error",
+        "item_amino_acid",
+        "item_amino_acid",
+        "item_amino_acid",
+        "item_dna",
+        "item_amino_acid",
+        "item_prokaryotic_cell",
+        "item_amino_acid",
+        "item_eukayoitc_cell",
+        "item_amino_acid"
+      ],
+      "reqs_truncated": true,
+      "blob": "PrizeSegments",
+      "decoded_fields": [],
+      "located_in_asset": true
+    },
+    "achievement_on_dry_land": {
+      "origin": "ach_badge_extinct",
+      "req_keys": [
+        "ach_badge_extinct",
+        "ach_badge_extinct",
+        "ach_badge_extinct",
+        "ach_badge_extinct",
+        "ach_badge_extinct_2",
+        "ach_badge_extinct_2",
+        "ach_badge_extinct_2",
+        "ach_badge_extinct_2",
+        "achievement_reward"
+      ],
+      "reqs_truncated": false,
+      "blob": "010101101001010110",
+      "decoded_fields": [],
+      "located_in_asset": true
+    },
+    "achievement_dinosaur": {
+      "origin": "ach_badge_james_webb",
+      "req_keys": [
+        "ach_badge_james_webb",
+        "ach_badge_james_webb",
+        "ach_badge_james_webb",
+        "ach_badge_extinct_3",
+        "ach_badge_extinct_3",
+        "ach_badge_extinct_3",
+        "ach_badge_extinct_3"
+      ],
+      "reqs_truncated": false,
+      "blob": "OnPressClaim",
+      "decoded_fields": [],
+      "located_in_asset": true
+    }
+  },
+  "missing_in_asset": [
+    "achievement_first_life",
+    "achievement_leave_ocean_floor",
+    "achievement_first_human",
+    "achievement_first_tech",
+    "achievement_singularity",
+    "achievement_terraform",
+    "achievement_dino_reset",
+    "ach_trex",
+    "ach_bird",
+    "ach_croc",
+    "ach_regicide",
+    "achievement_shark_week",
+    "ach_feliformes",
+    "ach_second_singularity",
+    "achievement_beyond",
+    "ach_complete_planets",
+    "ach_complete_beyond1"
+  ]
+}

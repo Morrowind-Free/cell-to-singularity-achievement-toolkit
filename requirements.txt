@@ -1,0 +1,6 @@
+# 仓库 .venv 专用依赖。系统 Python 跑 cts_survey.survey（只读元数据扫描）只用标准库。
+# 安装：.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+dnfile==0.18.0      # ECMA-335 元数据读取（dnmeta.py）
+nrbf==0.1.2         # NRBF 只读对象图（save_model.py）
+dnbflib==1.1.1      # NRBF 读取 / 索引 / 重建，字节级往返验收（save_model.py）

@@ -1,0 +1,3452 @@
+{
+  "assembly": "Assembly-CSharp.dll",
+  "assembly_sha256": "09734cbb0115a6d06cc9df8ab4d0cd03d4b1d57e77668e52df0ead6a2380b2f8",
+  "types": {
+    "Achievement": {
+      "namespace": "",
+      "name": "Achievement",
+      "fields": [
+        {
+          "name": "_achievements",
+          "type": "System.Collections.Generic.Dictionary`2<String, Achievement>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "isSteamAchievment",
+          "type": "Boolean",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "OnAchievementComplete",
+          "type": "System.Action",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "CheckSteamAch",
+          "type": "System.Action",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "item",
+          "type": "ItemInfo",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "type",
+          "type": "String",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        }
+      ],
+      "methods": [
+        {
+          "name": "get_achievements",
+          "rva": 255488
+        },
+        {
+          "name": "SetAsSteamAchieve",
+          "rva": 255495
+        },
+        {
+          "name": "init",
+          "rva": 255503,
+          "strings": [
+            "item_error"
+          ],
+          "calls": [
+            ".ctor",
+            "?::get_Count",
+            "?::set_Item",
+            "get_achievements"
+          ]
+        },
+        {
+          "name": "Clean",
+          "rva": 255538,
+          "calls": [
+            "?::.ctor",
+            "?::Clear"
+          ]
+        },
+        {
+          "name": "FindAchievementOrNull",
+          "rva": 255560,
+          "strings": [
+            "FindAchievementOrNull: achievement found, but was null: '",
+            "'",
+            "FindAchievementOrNull: achievement not found: '",
+            "'"
+          ],
+          "calls": [
+            "?::TryGetValue",
+            "System.String::Concat",
+            "UnityEngine.Debug::LogError",
+            "get_achievements",
+            "init"
+          ]
+        },
+        {
+          "name": "findAchievement",
+          "rva": 255641,
+          "strings": [
+            "Achievement TYPE NOT FOUND: ",
+            "item_error"
+          ],
+          "calls": [
+            "?::ContainsKey",
+            "?::get_Item",
+            "System.String::Concat",
+            "UnityEngine.Debug::Log",
+            "get_achievements",
+            "init"
+          ]
+        },
+        {
+          "name": "setAchievementType",
+          "rva": 255704,
+          "strings": [
+            "Achievement Key already used: "
+          ],
+          "calls": [
+            "?::ContainsKey",
+            "?::set_Item",
+            "System.String::Concat",
+            "UnityEngine.Debug::Log",
+            "get_achievements"
+          ]
+        },
+        {
+          "name": "status",
+          "rva": 255760,
+          "strings": [
+            "item_error",
+            "item_error"
+          ],
+          "calls": [
+            "FindItem",
+            "ShouldUpdateInCurrentMode",
+            "System.Action::Invoke",
+            "System.String::op_Equality",
+            "achievement_complete",
+            "isAchievementUnlocked",
+            "requermentMeet",
+            "set_owned"
+          ]
+        },
+        {
+          "name": "isAchievementUnlocked",
+          "rva": 255937,
+          "calls": [
+            "FindItem",
+            "get_purchased"
+          ]
+        },
+        {
+          "name": "requermentMeet",
+          "rva": 241200
+        },
+        {
+          "name": "get_KeyItemType",
+          "rva": 255980
+        },
+        {
+          "name": "achievement_complete",
+          "rva": 14116
+        },
+        {
+          "name": "ShouldUpdateInCurrentMode",
+          "rva": 255984,
+          "calls": [
+            "?::Contains",
+            "UnityEngine.Object::op_Implicit"
+          ]
+        },
+        {
+          "name": ".ctor",
+          "rva": 256273,
+          "strings": [
+            "item_error"
+          ],
+          "calls": [
+            "System.Object::.ctor"
+          ]
+        },
+        {
+          "name": ".cctor",
+          "rva": 256292,
+          "calls": [
+            "?::.ctor"
+          ]
+        }
+      ]
+    },
+    "AchievementSystem": {
+      "namespace": "",
+      "name": "AchievementSystem",
+      "fields": [
+        {
+          "name": "OnStatusUpdated",
+          "type": "System.Action",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "instance",
+          "type": "AchievementSystem",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "EmptyAchievementDefs",
+          "type": "ET_1d",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                  True\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "defs",
+          "type": "ET_1d",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "dp",
+          "type": "UIDecisionPanel",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "panel",
+          "type": "UIDecisionPanel",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "view",
+          "type": "UIDecisionPanel",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        }
+      ],
+      "methods": [
+        {
+          "name": "get_Instance",
+          "rva": 256341,
+          "calls": [
+            ".ctor"
+          ]
+        },
+        {
+          "name": "GetDef",
+          "rva": 256365
+        },
+        {
+          "name": "InitAchievementDefs",
+          "rva": 256376,
+          "strings": [
+            "achievement_first_life",
+            "achievement_building_blocks_of_life",
+            "achievement_road_to_humen",
+            "achievement_on_dry_land",
+            "achievement_marching_land",
+            "achievement_first_human",
+            "achievement_first_tech",
+            "achievement_leave_ocean_floor",
+            "achievement_first_multicellular",
+            "achievement_first_money",
+            "achievement_survival",
+            "achievement_beyond_portal",
+            "achievement_moon",
+            "achievement_earth",
+            "achievement_thinking",
+            "achievement_unlock_ideas",
+            "achievement_explore_fix",
+            "achievement_philosophy",
+            "achievement_empire",
+            "achievement_singularity",
+            "achievement_tut_life",
+            "achievement_tut_saves",
+            "achievement_tut_store",
+            "achievement_tut_dna",
+            "achievement_tut_darwin",
+            "achievement_tut_timeflux_trigger",
+            "achievement_tut_dashboard_trigger",
+            "achievement_tut_garden_trigger",
+            "achievement_photo_booth",
+            "achievement_reward",
+            "ach_tut_photo",
+            "achievement_future_explore",
+            "achievement_hello_cyborg",
+            "achievement_soup",
+            "ach_writing",
+            "ach_atom_bomb",
+            "ach_science",
+            "#US00105d73",
+            "ach_badge_james_webb"
+          ],
+          "calls": [
+            ".ctor",
+            "<token 000f6573>",
+            "<token 00105773>",
+            "<token 00105f73>",
+            "<token 01461572>",
+            "<token 01462972>",
+            "<token 73700146>",
+            "<token a206000e>",
+            "<token a2060011>"
+          ]
+        },
+        {
+          "name": "InitDinoAchievementDefs",
+          "rva": 260628,
+          "calls": [
+            ".ctor",
+            "<token 000e0273>",
+            "<token 000e0473>",
+            "<token 2b0000bc>",
+            "<token 2b0000bd>"
+          ]
+        },
+        {
+          "name": "InitBeyondAchievementDefs",
+          "rva": 261112,
+          "strings": [
+            "#US000db273"
+          ],
+          "calls": [
+            ".ctor",
+            "<token 000ca873>",
+            "<token 000d0273>",
+            "<token 000d2673>",
+            "<token 000d6673>",
+            "<token 000d6873>",
+            "<token 2b0000bc>",
+            "<token 2b0000bd>",
+            "<token a206000d>"
+          ]
+        },
+        {
+          "name": ".ctor",
+          "rva": 12855,
+          "calls": [
+            "System.Object::.ctor"
+          ]
+        },
+        {
+          "name": "RemoveOnAchievementComplete",
+          "rva": 263308,
+          "calls": [
+            "?::GetEnumerator",
+            "?::MoveNext",
+            "?::get_Current",
+            "?::get_Value",
+            "System.IDisposable::Dispose",
+            "get_achievements"
+          ]
+        },
+        {
+          "name": "CleanupForUnloadScene",
+          "rva": 263396
+        },
+        {
+          "name": "setup",
+          "rva": 263408,
+          "strings": [
+            "achievement_first_life",
+            "achievement_first_life",
+            "",
+            "achievement_building_blocks_of_life",
+            "achievement_road_to_humen",
+            "achievement_on_dry_land",
+            "achievement_on_dry_land",
+            "achievement_marching_land",
+            "achievement_first_human",
+            "achievement_first_human",
+            "achievement_leave_ocean_floor",
+            "achievement_leave_ocean_floor",
+            "achievement_first_tech",
+            "achievement_first_tech",
+            "achievement_first_money",
+            "achievement_survival",
+            "achievement_moon",
+            "achievement_first_multicellular",
+            "achievement_empire",
+            "achievement_philosophy",
+            "achievement_tut_saves",
+            "achievement_tut_life",
+            "ach_tut_photo",
+            "achievement_photo_booth",
+            "achievement_reward",
+            "achievement_soup",
+            "ach_writing",
+            "ach_coins",
+            "ach_iron_age",
+            "ach_science",
+            "ach_farming",
+            "ach_",
+            "ach_mass_prod",
+            "ach_speech",
+            "ach_atom_bomb",
+            "achievement_singularity",
+            "achievement_singularity",
+            "achievement_ai",
+            "achievement_mind_upload",
+            "achievement_self_assembly",
+            "achievement_reality_machine",
+            "achievement_terraform",
+            "achievement_terraform",
+            "achievement_dino_reset",
+            "achievement_dino_reset",
+            "achievement_dinosaur",
+            "achievement_dinosaur",
+            "ach_trex",
+            "ach_trex",
+            "ach_bird",
+            "ach_bird",
+            "ach_croc",
+            "ach_croc",
+            "ach_regicide",
+            "ach_regicide",
+            "achievement_shark_week",
+            "achievement_shark_week",
+            "ach_feliformes",
+            "ach_feliformes",
+            "ach_second_singularity",
+            "ach_second_singularity",
+            "ach_complete_planets",
+            "ach_complete_planets",
+            "ach_complete_beyond1",
+            "ach_complete_beyond1",
+            "achievement_beyond",
+            "achievement_beyond"
+          ],
+          "calls": [
+            "<token 7306000b>",
+            "Clean",
+            "Init",
+            "InitAchievementDefs",
+            "InitBeyondAchievementDefs",
+            "InitDinoAchievementDefs",
+            "RemoveOnAchievementComplete",
+            "System.Action::.ctor",
+            "System.Delegate::Combine",
+            "findAchievement",
+            "get_Simulation"
+          ]
+        },
+        {
+          "name": "Status",
+          "rva": 266308,
+          "calls": [
+            "?::GetEnumerator",
+            "?::MoveNext",
+            "?::get_Current",
+            "?::get_Value",
+            "FlushPendingThrottled",
+            "System.Action::Invoke",
+            "System.IDisposable::Dispose",
+            "get_achievements",
+            "status"
+          ]
+        },
+        {
+          "name": "complete_achievement_first_life",
+          "rva": 266420,
+          "strings": [
+            "ach_primordial_soup",
+            "w_ok",
+            "sprites/ach/ach_soup",
+            "achievement_first_life",
+            "achievement_first_life",
+            "bgmClever"
+          ],
+          "calls": [
+            "FindItem",
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "Unlock",
+            "getSingleton"
+          ]
+        },
+        {
+          "name": "steam_first_life_check",
+          "rva": 266535,
+          "strings": [
+            "achievement_first_life"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_achievement_first_money",
+          "rva": 266548,
+          "strings": [
+            "d_entropy",
+            "ach_collect_entropy",
+            "<sprite=0>",
+            "<color=yellow>",
+            "d_entropy",
+            "</color>",
+            "\n\n",
+            "ach_use_entropy",
+            "sprites/ui/entropy",
+            "w_ok",
+            "entropy_popup",
+            "d_entropy",
+            "ach_collect_entropy",
+            "<sprite=0>",
+            "<color=yellow>",
+            "d_entropy",
+            "</color>",
+            "\n\n",
+            "ach_use_entropy",
+            "sprites/ui/entropy",
+            "w_ok",
+            "entropy_popup"
+          ],
+          "calls": [
+            ".ctor",
+            "?::.ctor",
+            "?::Add",
+            "ForceUpdate",
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "LogEvent",
+            "ShowDecisionPanel",
+            "System.String::Concat",
+            "System.String::Format",
+            "getSingleton"
+          ]
+        },
+        {
+          "name": "LogEntropyPopupClose",
+          "rva": 267178,
+          "strings": [
+            "entropy_popup_closed"
+          ],
+          "calls": [
+            "LogEvent",
+            "getSingleton"
+          ]
+        },
+        {
+          "name": "complete_achievement_building_blocks_of_life",
+          "rva": 14116
+        },
+        {
+          "name": "complete_achievement_road_to_humen",
+          "rva": 267196,
+          "strings": [
+            "ach_monkey",
+            "sprites/ach/ach_monkey",
+            "bgmWelcome"
+          ],
+          "calls": [
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "getSingleton",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "complete_achievement_on_dry_land",
+          "rva": 267272,
+          "strings": [
+            "ach_tetrapod",
+            "sprites/ach/ach_reptial",
+            "achievement_on_dry_land",
+            "achievement_on_dry_land",
+            "bgmConan"
+          ],
+          "calls": [
+            "FindItem",
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "ShowNote",
+            "Unlock",
+            "getSingleton",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "steam_on_dry_land_check",
+          "rva": 267372,
+          "strings": [
+            "achievement_on_dry_land"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_marching_land",
+          "rva": 14116
+        },
+        {
+          "name": "Complete_achievement_first_human",
+          "rva": 267388,
+          "strings": [
+            "ach_first_human",
+            "sprites/ach/ach_mind",
+            "achievement_first_human",
+            "bgmVox"
+          ],
+          "calls": [
+            "FindItem",
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "ShowNote",
+            "getSingleton",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "steam_first_human_check",
+          "rva": 267477,
+          "strings": [
+            "achievement_first_human"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "steam_shark_week_check",
+          "rva": 267490,
+          "strings": [
+            "achievement_shark_week"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "steam_ach_feliformes_check",
+          "rva": 267503,
+          "strings": [
+            "ach_feliformes"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "steam_ach_second_sing_check",
+          "rva": 267516,
+          "strings": [
+            "ach_second_singularity"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_achievement_leave_ocean_floor",
+          "rva": 267532,
+          "strings": [
+            "ach_jelly",
+            "sprites/ach/ach_jelly",
+            "achievement_leave_ocean_floor",
+            "achievement_leave_ocean_floor",
+            "bgm04"
+          ],
+          "calls": [
+            "FindItem",
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "ShowNote",
+            "Unlock",
+            "getSingleton",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "steam_leave_ocean_check",
+          "rva": 267632,
+          "strings": [
+            "achievement_leave_ocean_floor"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_achievement_first_tech",
+          "rva": 267648,
+          "strings": [
+            "ach_first_tech",
+            "sprites/ach/ach_rock",
+            "achievement_first_tech",
+            "achievement_first_tech",
+            "bgmClever"
+          ],
+          "calls": [
+            "FindItem",
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "ShowNote",
+            "Unlock",
+            "getSingleton",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "steam_first_tech_check",
+          "rva": 267748,
+          "strings": [
+            "achievement_first_tech"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_achievement_survival",
+          "rva": 267761,
+          "strings": [
+            "bgmConan"
+          ],
+          "calls": [
+            "PlayBgmInterlude",
+            "getSingleton"
+          ]
+        },
+        {
+          "name": "complete_achievement_moon",
+          "rva": 267780,
+          "strings": [
+            "zh-CN",
+            "ach_moon",
+            "sprites/ach/ach_moon",
+            "bgmConan"
+          ],
+          "calls": [
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "System.String::op_Equality",
+            "getSingleton",
+            "get_CurrentLanguageCode",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "complete_ach_writing",
+          "rva": 267872,
+          "strings": [
+            "ach_writing_desc",
+            "sprites/ach/ach_writing",
+            "bgmVox"
+          ],
+          "calls": [
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "getSingleton",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "complete_ach_atom_bomb",
+          "rva": 267948,
+          "strings": [
+            "ach_bomb_desc",
+            "sprites/ach/ach_bomb",
+            "bgmMarch"
+          ],
+          "calls": [
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "getSingleton",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "complete_ach_speech",
+          "rva": 268024,
+          "strings": [
+            "ach_speech_desc",
+            "sprites/ach/ach_speech",
+            "bgmVox"
+          ],
+          "calls": [
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "getSingleton",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "complete_ach_coins",
+          "rva": 268100,
+          "strings": [
+            "ach_coin_desc",
+            "sprites/ach/ach_coin",
+            "bgmConan"
+          ],
+          "calls": [
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "getSingleton",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "complete_ach_iron_age",
+          "rva": 268176,
+          "strings": [
+            "ach_iron_age_desc",
+            "sprites/ach/ach_iron",
+            "bgmMarch"
+          ],
+          "calls": [
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "getSingleton",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "complete_ach_science",
+          "rva": 268252,
+          "strings": [
+            "ach_science_desc",
+            "sprites/ach/ach_sci",
+            "bgmClever"
+          ],
+          "calls": [
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "getSingleton",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "complete_ach_steam_engine",
+          "rva": 268328,
+          "strings": [
+            "ach_steam_desc",
+            "sprites/ach/ach_steam",
+            "bgmConan"
+          ],
+          "calls": [
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "getSingleton",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "complete_ach_mass_prod",
+          "rva": 268404,
+          "strings": [
+            "ach_mass_desc",
+            "sprites/ach/ach_mass",
+            "bgmMarch"
+          ],
+          "calls": [
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "getSingleton",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "complete_ach_farming",
+          "rva": 268480,
+          "strings": [
+            "ach_farm_desc",
+            "sprites/ach/ach_farm",
+            "bgmClever"
+          ],
+          "calls": [
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "getSingleton",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "complete_achievement_terraform",
+          "rva": 268556,
+          "strings": [
+            "ach_terraform",
+            "sprites/ach/mars_finish",
+            "achievement_terraform",
+            "bgmMarch"
+          ],
+          "calls": [
+            "GetTranslation",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "Unlock",
+            "getSingleton",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "steam_terraform_check",
+          "rva": 268634,
+          "strings": [
+            "achievement_terraform"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_achievement_dino_reset",
+          "rva": 268647,
+          "strings": [
+            "achievement_dino_reset"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_achievement_dinosaur",
+          "rva": 268660,
+          "strings": [
+            "achievement_dinosaur"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_achievement_trex",
+          "rva": 268673,
+          "strings": [
+            "ach_trex"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_achievement_bird",
+          "rva": 268686,
+          "strings": [
+            "ach_bird"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_achievement_croc",
+          "rva": 268699,
+          "strings": [
+            "ach_croc"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_achievement_regicide",
+          "rva": 268712,
+          "strings": [
+            "ach_regicide"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_achievement_shark_week",
+          "rva": 267490,
+          "strings": [
+            "achievement_shark_week"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_ach_feliformes",
+          "rva": 267503,
+          "strings": [
+            "ach_feliformes"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_ach_second_sing",
+          "rva": 267516,
+          "strings": [
+            "ach_second_singularity"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_ach_complete_planets",
+          "rva": 268725,
+          "strings": [
+            "ach_complete_planets"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "steam_ach_complete_planets_check",
+          "rva": 268725,
+          "strings": [
+            "ach_complete_planets"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_ach_complete_beyond1",
+          "rva": 268738,
+          "strings": [
+            "ach_complete_beyond1"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "steam_ach_complete_beyond1_check",
+          "rva": 268738,
+          "strings": [
+            "ach_complete_beyond1"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_ach_unlock_beyond",
+          "rva": 268751,
+          "strings": [
+            "achievement_beyond"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "steam_ach_unlock_beyond_check",
+          "rva": 268751,
+          "strings": [
+            "achievement_beyond"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_ach_event_webb",
+          "rva": 268764,
+          "strings": [
+            "ach_event_webb"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "steam_ach_event_webb_check",
+          "rva": 268764,
+          "strings": [
+            "ach_event_webb"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_ach_event_fungi",
+          "rva": 268777,
+          "strings": [
+            "ach_event_fungi"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "steam_ach_event_fungi_check",
+          "rva": 268777,
+          "strings": [
+            "ach_event_fungi"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_ach_event_philo",
+          "rva": 268790,
+          "strings": [
+            "ach_event_philo"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "steam_ach_event_philo_check",
+          "rva": 268790,
+          "strings": [
+            "ach_event_philo"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "complete_elite",
+          "rva": 268804,
+          "strings": [
+            "Invitation",
+            "We've noticed you have been working hard to help push forward the companies research experiment. We wanted to show our appreciation by inviting you to join our exclusive with tons of perks. ",
+            "Architects Lounge Access",
+            "sprites/altsheet/700031_people_512x512",
+            "w_yes"
+          ],
+          "calls": [
+            ".ctor",
+            "?::.ctor",
+            "?::Add",
+            "GetTranslation",
+            "SaveGame",
+            "ShowDecisionPanel",
+            "System.Action::.ctor"
+          ]
+        },
+        {
+          "name": "complete_achievement_hello_mars",
+          "rva": 14116
+        },
+        {
+          "name": "TakeMeToTheLounge",
+          "rva": 268971,
+          "calls": [
+            "EnterLoungeScene"
+          ]
+        },
+        {
+          "name": "ShowSecondSing1",
+          "rva": 268978,
+          "calls": [
+            "System.Action::.ctor",
+            "UnlockAutomationInitially",
+            "delayedCall"
+          ]
+        },
+        {
+          "name": "ShowSecondSing3",
+          "rva": 269009,
+          "calls": [
+            "ClosePanel",
+            "System.Action::.ctor",
+            "UnityEngine.Object::op_Implicit",
+            "delayedCall"
+          ]
+        },
+        {
+          "name": "ShowSecondSing4",
+          "rva": 269058,
+          "calls": [
+            "ClosePanel"
+          ]
+        },
+        {
+          "name": "ShowFirstRebootmsg",
+          "rva": 269071,
+          "calls": [
+            "System.Action::.ctor",
+            "delayedCall"
+          ]
+        },
+        {
+          "name": "msgPrestige1_part1",
+          "rva": 269096,
+          "calls": [
+            "ClosePanel",
+            "System.Action::.ctor",
+            "UnityEngine.Object::op_Implicit",
+            "delayedCall"
+          ]
+        },
+        {
+          "name": "msgPrestige1_part2",
+          "rva": 269145,
+          "calls": [
+            "ClosePanel",
+            "System.Action::.ctor",
+            "UnityEngine.Object::op_Implicit",
+            "delayedCall"
+          ]
+        },
+        {
+          "name": "msgPrestige1_part3",
+          "rva": 269194,
+          "calls": [
+            "ClosePanel",
+            "System.Action::.ctor",
+            "UnityEngine.Object::op_Implicit",
+            "delayedCall"
+          ]
+        },
+        {
+          "name": "msgPrestige1_part4",
+          "rva": 269058,
+          "calls": [
+            "ClosePanel"
+          ]
+        },
+        {
+          "name": "complete_achievement_reality_machine",
+          "rva": 269243,
+          "calls": [
+            "FadeIn"
+          ]
+        },
+        {
+          "name": "CloseEntrobitPanel",
+          "rva": 269243,
+          "calls": [
+            "FadeIn"
+          ]
+        },
+        {
+          "name": "complete_achievement_first_multicellular",
+          "rva": 269268,
+          "strings": [
+            "bgm04"
+          ],
+          "calls": [
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "System.Action::.ctor",
+            "delayedCall",
+            "getSingleton"
+          ]
+        },
+        {
+          "name": "complete_achievement_tut_life",
+          "rva": 269345,
+          "calls": [
+            "HasPrestigedMainSim"
+          ]
+        },
+        {
+          "name": "complete_achievement_tut_save",
+          "rva": 269353,
+          "calls": [
+            "HasPrestigedMainSim",
+            "System.Action::.ctor",
+            "delayedCall"
+          ]
+        },
+        {
+          "name": "complete_achievement_tut_store",
+          "rva": 14116
+        },
+        {
+          "name": "complete_achievement_tut_photo",
+          "rva": 14116
+        },
+        {
+          "name": "complete_achievement_reward",
+          "rva": 14116
+        },
+        {
+          "name": "complete_achievement_photo_booth",
+          "rva": 14116
+        },
+        {
+          "name": "complete_achievement_soup",
+          "rva": 14116
+        },
+        {
+          "name": "complete_achievement_thinking",
+          "rva": 269404,
+          "strings": [
+            "ach_first_idea",
+            "sprites/ach/ach_light",
+            "bgmConan"
+          ],
+          "calls": [
+            "GetTranslation",
+            "HasPrestigedMainSim",
+            "PlayBgmInterlude",
+            "ShowDecisionPanel",
+            "getSingleton",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "complete_achievement_empire",
+          "rva": 14116
+        },
+        {
+          "name": "complete_achievement_philosophy",
+          "rva": 14116
+        },
+        {
+          "name": "complete_achievement_ai",
+          "rva": 269478,
+          "calls": [
+            "MinorEffect",
+            "System.Action::.ctor",
+            "delayedCall"
+          ]
+        },
+        {
+          "name": "complete_achievement_mind_upload",
+          "rva": 269513,
+          "calls": [
+            "MinorEffect",
+            "System.Action::.ctor",
+            "delayedCall"
+          ]
+        },
+        {
+          "name": "complete_achievement_self_assembly",
+          "rva": 269548,
+          "calls": [
+            "MinorEffect",
+            "System.Action::.ctor",
+            "delayedCall"
+          ]
+        },
+        {
+          "name": "complete_achievement_singularity",
+          "rva": 14116
+        },
+        {
+          "name": "steam_check_singularity_check",
+          "rva": 269583,
+          "strings": [
+            "achievement_singularity"
+          ],
+          "calls": [
+            "Unlock"
+          ]
+        },
+        {
+          "name": "DoTheEnding",
+          "rva": 269596,
+          "strings": [
+            "achievement_singularity",
+            "achievement_singularity"
+          ],
+          "calls": [
+            "FindItem",
+            "SaveGame",
+            "StartSingularityGlitchSequence",
+            "UnityEngine.Component::get_gameObject",
+            "UnityEngine.GameObject::SetActive",
+            "UnityEngine.Object::op_Implicit",
+            "Unlock",
+            "set_owned"
+          ]
+        },
+        {
+          "name": "SyncPlatformAchievementsFromSave",
+          "rva": 269704,
+          "strings": [
+            "achievement_first_life",
+            "achievement_leave_ocean_floor",
+            "achievement_on_dry_land",
+            "achievement_first_human",
+            "achievement_first_tech",
+            "achievement_singularity",
+            "achievement_terraform",
+            "stat_ascend",
+            "item_error",
+            "ach_first_reboot"
+          ],
+          "calls": [
+            "FindItem",
+            "Init",
+            "System.String::op_Inequality",
+            "Unlock",
+            "UpdateStatsAndAchievements",
+            "findAchievement",
+            "get_OwnsAnyAmountOf",
+            "isAchievementUnlocked"
+          ]
+        },
+        {
+          "name": ".cctor",
+          "rva": 269885
+        },
+        {
+          "name": "<ShowSecondSing1>b__71_0",
+          "rva": 269900,
+          "strings": [
+            "sty_m_sing_final1",
+            "sprites/ach/ach_reboot"
+          ],
+          "calls": [
+            "GetTranslation",
+            "ShowDecisionPanel",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "<ShowSecondSing3>b__72_0",
+          "rva": 269960,
+          "strings": [
+            "sty_m_sing_final3"
+          ],
+          "calls": [
+            "GetTranslation",
+            "ShowDecisionPanel",
+            "System.Action::.ctor",
+            "get_W_GOTIT"
+          ]
+        },
+        {
+          "name": "<ShowFirstRebootmsg>b__74_0",
+          "rva": 270024,
+          "strings": [
+            "...?",
+            "sprites/ach/ach_reboot"
+          ],
+          "calls": [
+            "ShowDecisionPanel",
+            "System.Action::.ctor",
+            "System.String::Concat",
+            "get_PRESTIGE_1",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "<msgPrestige1_part1>b__75_0",
+          "rva": 270079,
+          "strings": [
+            "...",
+            "sprites/ach/ach_reboot"
+          ],
+          "calls": [
+            "ShowDecisionPanel",
+            "System.Action::.ctor",
+            "System.String::Concat",
+            "get_PRESTIGE_1_MSG2",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "<msgPrestige1_part2>b__76_0",
+          "rva": 270134,
+          "strings": [
+            "sprites/ach/ach_reboot"
+          ],
+          "calls": [
+            "ShowDecisionPanel",
+            "System.Action::.ctor",
+            "get_PRESTIGE_1_MSG3",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "<msgPrestige1_part3>b__77_0",
+          "rva": 270179,
+          "strings": [
+            "sprites/ach/ach_reboot"
+          ],
+          "calls": [
+            "ShowDecisionPanel",
+            "System.Action::.ctor",
+            "get_PRESTIGE_1_MSG4",
+            "get_W_GOTIT"
+          ]
+        },
+        {
+          "name": "<complete_achievement_ai>b__93_0",
+          "rva": 270224,
+          "strings": [
+            "ach_sing_ai"
+          ],
+          "calls": [
+            "ClosePanel",
+            "GetTranslation",
+            "ShowDecisionPanel",
+            "UnityEngine.Object::op_Inequality",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "<complete_achievement_mind_upload>b__94_0",
+          "rva": 270304,
+          "strings": [
+            "ach_sing_mind"
+          ],
+          "calls": [
+            "ClosePanel",
+            "GetTranslation",
+            "ShowDecisionPanel",
+            "UnityEngine.Object::op_Inequality",
+            "get_W_OK"
+          ]
+        },
+        {
+          "name": "<complete_achievement_self_assembly>b__95_0",
+          "rva": 270384,
+          "strings": [
+            "ach_sing_nano"
+          ],
+          "calls": [
+            "ClosePanel",
+            "GetTranslation",
+            "ShowDecisionPanel",
+            "UnityEngine.Object::op_Inequality",
+            "get_W_OK"
+          ]
+        }
+      ]
+    },
+    "AchievementFactory": {
+      "namespace": "",
+      "name": "AchievementFactory",
+      "fields": [
+        {
+          "name": "statLevel",
+          "type": "Int32",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        }
+      ],
+      "methods": [
+        {
+          "name": "achievement_complete",
+          "rva": 294932,
+          "calls": [
+            ".ctor",
+            "FindItem",
+            "ShowNote",
+            "System.Action::.ctor",
+            "UnityEngine.Object::op_Implicit",
+            "delayedCall"
+          ]
+        },
+        {
+          "name": ".ctor",
+          "rva": 295023,
+          "calls": [
+            ".ctor"
+          ]
+        }
+      ]
+    },
+    "AchievementNorm": {
+      "namespace": "",
+      "name": "AchievementNorm",
+      "fields": [],
+      "methods": [
+        {
+          "name": "achievement_complete",
+          "rva": 295044,
+          "calls": [
+            "FindItem",
+            "ShowNote"
+          ]
+        },
+        {
+          "name": ".ctor",
+          "rva": 295023,
+          "calls": [
+            ".ctor"
+          ]
+        }
+      ]
+    },
+    "AchievementManager": {
+      "namespace": "",
+      "name": "AchievementManager",
+      "fields": [
+        {
+          "name": "initialized",
+          "type": "Boolean",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "steamAchDB",
+          "type": "Virtual_Steam_Ach_DB",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "instancedAchList",
+          "type": "System.Collections.Generic.List`1<Virtual_Steam_Ach_Inst>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                  True\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "updateTime",
+          "type": "Single",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                                True\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                   True\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "internalTimer",
+          "type": "Single",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        }
+      ],
+      "methods": [
+        {
+          "name": "Start",
+          "rva": 299504,
+          "calls": [
+            "InitializeAndCacheInfos",
+            "InitializePlatform"
+          ]
+        },
+        {
+          "name": "InitializePlatform",
+          "rva": 14116
+        },
+        {
+          "name": "InitializeAndCacheInfos",
+          "rva": 299520,
+          "strings": [
+            "Achievements: DB is missing.",
+            "item_error",
+            "Achievements: Could not find ItemInfo for key '",
+            "'."
+          ],
+          "calls": [
+            ".ctor",
+            "?::Add",
+            "?::Clear",
+            "?::get_Count",
+            "?::get_Item",
+            "FindItem",
+            "System.String::Concat",
+            "UnityEngine.Debug::LogError",
+            "UnityEngine.Object::op_Equality",
+            "get_Simulation"
+          ]
+        },
+        {
+          "name": "Update",
+          "rva": 299895,
+          "calls": [
+            "CheckAchievements",
+            "UnityEngine.Time::get_deltaTime"
+          ]
+        },
+        {
+          "name": "CheckAchievements",
+          "rva": 299956,
+          "calls": [
+            "?::get_Count",
+            "?::get_Item",
+            "AreAllReqsMet",
+            "IsAnyReqMet",
+            "UnlockOnActivePlatform"
+          ]
+        },
+        {
+          "name": "AreAllReqsMet",
+          "rva": 300060,
+          "calls": [
+            "?::get_Count",
+            "?::get_Item",
+            "IsReqMet"
+          ]
+        },
+        {
+          "name": "IsAnyReqMet",
+          "rva": 300144,
+          "calls": [
+            "?::get_Count",
+            "?::get_Item",
+            "IsReqMet"
+          ]
+        },
+        {
+          "name": "IsReqMet",
+          "rva": 300228,
+          "calls": [
+            "get_dVar4",
+            "get_owned"
+          ]
+        },
+        {
+          "name": "UnlockOnActivePlatform",
+          "rva": 300304,
+          "strings": [
+            "Achievements: Steam key missing; cannot unlock.",
+            "Achievements: Steam not initialized; cannot unlock."
+          ],
+          "calls": [
+            "System.String::IsNullOrWhiteSpace",
+            "UnityEngine.Debug::LogWarning",
+            "UnlockAchievement",
+            "get_Initialized"
+          ]
+        },
+        {
+          "name": ".ctor",
+          "rva": 300364,
+          "calls": [
+            "?::.ctor",
+            "UnityEngine.MonoBehaviour::.ctor"
+          ]
+        }
+      ]
+    },
+    "Virtual_Steam_Ach_Inst": {
+      "namespace": "",
+      "name": "Virtual_Steam_Ach_Inst",
+      "fields": [
+        {
+          "name": "ach",
+          "type": "Virtual_Steam_Ach",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "complete",
+          "type": "Boolean",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "cachedInfos",
+          "type": "System.Collections.Generic.List`1<CachedReq>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        }
+      ],
+      "methods": [
+        {
+          "name": ".ctor",
+          "rva": 300383,
+          "calls": [
+            "?::.ctor",
+            "System.Object::.ctor"
+          ]
+        }
+      ]
+    },
+    "Virtual_Steam_Ach_DB": {
+      "namespace": "",
+      "name": "Virtual_Steam_Ach_DB",
+      "fields": [
+        {
+          "name": "steamAch",
+          "type": "System.Collections.Generic.List`1<Virtual_Steam_Ach>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        }
+      ],
+      "methods": [
+        {
+          "name": ".ctor",
+          "rva": 300432,
+          "calls": [
+            "?::.ctor",
+            "UnityEngine.ScriptableObject::.ctor"
+          ]
+        }
+      ]
+    },
+    "Virtual_Steam_Ach": {
+      "namespace": "",
+      "name": "Virtual_Steam_Ach",
+      "fields": [
+        {
+          "name": "steamKey",
+          "type": "String",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "googlePlayId",
+          "type": "String",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "origin",
+          "type": "SimulationOrigin",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "unlockCondition",
+          "type": "VirtualSteamReqUnlockCon",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "reqs",
+          "type": "System.Collections.Generic.List`1<Virtual_Steam_Ach_Req>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        }
+      ],
+      "methods": [
+        {
+          "name": ".ctor",
+          "rva": 300451,
+          "calls": [
+            "?::.ctor",
+            "System.Object::.ctor"
+          ]
+        }
+      ]
+    },
+    "Virtual_Steam_Ach_Req": {
+      "namespace": "",
+      "name": "Virtual_Steam_Ach_Req",
+      "fields": [
+        {
+          "name": "key",
+          "type": "String",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "type",
+          "type": "VirtualSteamReqType",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "amt",
+          "type": "Double",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        }
+      ],
+      "methods": []
+    },
+    "AchievementIdMap": {
+      "namespace": "",
+      "name": "AchievementIdMap",
+      "fields": [
+        {
+          "name": "entries",
+          "type": "System.Collections.Generic.List`1<Entry>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        }
+      ],
+      "methods": [
+        {
+          "name": ".ctor",
+          "rva": 300470,
+          "calls": [
+            "?::.ctor",
+            "UnityEngine.ScriptableObject::.ctor"
+          ]
+        }
+      ]
+    },
+    "PlatformAchievements": {
+      "namespace": "",
+      "name": "PlatformAchievements",
+      "fields": [
+        {
+          "name": "_initialized",
+          "type": "Boolean",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "_gpgsMap",
+          "type": "System.Collections.Generic.Dictionary`2<String, String>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        }
+      ],
+      "methods": [
+        {
+          "name": "Init",
+          "rva": 300492,
+          "strings": [
+            "AchievementIdMap",
+            "PlatformAchievements: Could not load Resources/AchievementIdMap.asset"
+          ],
+          "calls": [
+            "<token 2b0000be>",
+            "?::.ctor",
+            "?::GetEnumerator",
+            "?::MoveNext",
+            "?::get_Count",
+            "?::get_Current",
+            "?::set_Item",
+            "System.IDisposable::Dispose",
+            "System.String::IsNullOrWhiteSpace",
+            "UnityEngine.Debug::LogWarning",
+            "UnityEngine.Object::op_Equality",
+            "UnityEngine.Object::op_Inequality"
+          ]
+        },
+        {
+          "name": "Unlock",
+          "rva": 300712,
+          "calls": [
+            "CheckAchievementUnlockStatus",
+            "Init",
+            "System.String::IsNullOrWhiteSpace",
+            "UnlockAchievement",
+            "get_Initialized"
+          ]
+        },
+        {
+          "name": "OnAuthenticated",
+          "rva": 14116
+        },
+        {
+          "name": "FlushPending",
+          "rva": 14116
+        },
+        {
+          "name": "ResyncOwned",
+          "rva": 14116
+        },
+        {
+          "name": "IsPlatformOnlyOwned",
+          "rva": 300760,
+          "strings": [
+            "ach_first_reboot",
+            "stat_ascend",
+            "item_error"
+          ],
+          "calls": [
+            "FindItem",
+            "System.String::op_Equality",
+            "System.String::op_Inequality",
+            "get_OwnsAnyAmountOf"
+          ]
+        },
+        {
+          "name": "FlushPendingThrottled",
+          "rva": 14116
+        }
+      ]
+    },
+    "SaveFileIO": {
+      "namespace": "",
+      "name": "SaveFileIO",
+      "fields": [
+        {
+          "name": "SaveFileSuffix",
+          "type": "String",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                                True\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                   True\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "LogSaveLoadAndHashes",
+          "type": "Boolean",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                                True\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                   True\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "writeToFileMarker",
+          "type": "Unity.Profiling.ProfilerMarker",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "writeToStreamMarker",
+          "type": "Unity.Profiling.ProfilerMarker",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "hasLoggedWriteFailure",
+          "type": "Boolean",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "OverwriteBackupSave",
+          "type": "Boolean",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                                True\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                   True\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "DontOverwriteBackupSave",
+          "type": "Boolean",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                                True\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                   True\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "SaveSlot1",
+          "type": "Int32",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                                True\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                   True\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "SaveSlot2",
+          "type": "Int32",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                                True\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                   True\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "SaveSlotDeepBackup",
+          "type": "Int32",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                                True\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                   True\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "alpha_number",
+          "type": "Int32",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                                True\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                   True\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "slots",
+          "type": "ET_1d",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                  True\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "alphaSlots",
+          "type": "ET_1d",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                  True\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "kSaveSlot",
+          "type": "String",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                                True\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                   True\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        },
+        {
+          "name": "hasShownSaveFailurePopup",
+          "type": "Boolean",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                    True\nfdUnknown1                                 False"
+        }
+      ],
+      "methods": [
+        {
+          "name": "GetCurrentSlots",
+          "rva": 2050969,
+          "calls": [
+            "get_mode"
+          ]
+        },
+        {
+          "name": "GetCurrentSaveSlotIndex",
+          "rva": 2050990,
+          "strings": [
+            "ksaveslot"
+          ],
+          "calls": [
+            "GetInt"
+          ]
+        },
+        {
+          "name": "GetAltSaveSlotIndex",
+          "rva": 2051003,
+          "calls": [
+            "GetCurrentSaveSlotIndex",
+            "GetOtherSaveSlotIndex"
+          ]
+        },
+        {
+          "name": "GetOtherSaveSlotIndex",
+          "rva": 2051015
+        },
+        {
+          "name": "SwapSaveSlots",
+          "rva": 2051023,
+          "calls": [
+            "GetAltSaveSlotIndex",
+            "SetCurrentSaveSlotIndex"
+          ]
+        },
+        {
+          "name": "SetCurrentSaveSlotIndex",
+          "rva": 2051035,
+          "strings": [
+            "ksaveslot"
+          ],
+          "calls": [
+            "SetInt"
+          ]
+        },
+        {
+          "name": "GetSaveSlotFilename",
+          "rva": 2051048,
+          "calls": [
+            "GetSaveSlotFileTitle",
+            "System.String::Concat",
+            "UnityEngine.Application::get_persistentDataPath"
+          ]
+        },
+        {
+          "name": "GetSaveSlotFileTitle",
+          "rva": 2051079,
+          "calls": [
+            "GetCurrentSlots"
+          ]
+        },
+        {
+          "name": "GetSaveSlotFileTitleNoLeadingSlash",
+          "rva": 2051088,
+          "calls": [
+            "GetSaveSlotFileTitle",
+            "System.String::StartsWith",
+            "System.String::Substring"
+          ]
+        },
+        {
+          "name": "WriteNextSave",
+          "rva": 2051144,
+          "strings": [
+            "WriteCurrentSave: null save object!"
+          ],
+          "calls": [
+            "GetAltSaveSlotIndex",
+            "SetCurrentSaveSlotIndex",
+            "UnityEngine.Debug::LogError",
+            "WriteSaveSlotToFile"
+          ]
+        },
+        {
+          "name": "WriteSaveSlotToFile",
+          "rva": 2051196,
+          "calls": [
+            "GetSaveSlotFilename",
+            "System.Diagnostics.Stopwatch::.ctor",
+            "System.Diagnostics.Stopwatch::Start",
+            "System.Diagnostics.Stopwatch::Stop",
+            "WriteSaveToFilename"
+          ]
+        },
+        {
+          "name": "CheckSaveFileSlotExists",
+          "rva": 2051240,
+          "calls": [
+            "CheckSaveFileExists",
+            "GetSaveSlotFilename"
+          ]
+        },
+        {
+          "name": "CheckSaveFileExists",
+          "rva": 2051253,
+          "calls": [
+            "System.IO.File::Exists"
+          ]
+        },
+        {
+          "name": "ConvertSaveFileTitleToSaveFilename",
+          "rva": 2051264,
+          "strings": [
+            ".gd",
+            ".gd"
+          ],
+          "calls": [
+            "System.Char::ToString",
+            "System.String::Concat",
+            "System.String::EndsWith",
+            "System.String::ToLowerInvariant",
+            "UnityEngine.Application::get_persistentDataPath"
+          ]
+        },
+        {
+          "name": "ReadSaveSlotFromFile",
+          "rva": 2051332,
+          "calls": [
+            "GetSaveSlotFilename",
+            "ReadSaveFileFromFilename"
+          ]
+        },
+        {
+          "name": "WriteSaveToStream",
+          "rva": 2051348,
+          "calls": [
+            "<token 0e2f720c>",
+            "PlatformSafeMessage",
+            "System.IDisposable::Dispose",
+            "System.Runtime.Serialization.Formatters.Binary.BinaryFormatter::.ctor",
+            "System.Runtime.Serialization.Formatters.Binary.BinaryFormatter::Serialize",
+            "System.String::Concat",
+            "Unity.Profiling.ProfilerMarker::Auto",
+            "UnityEngine.ISerializationCallbackReceiver::OnBeforeSerialize"
+          ]
+        },
+        {
+          "name": "WriteSaveToFilename",
+          "rva": 2051472,
+          "strings": [
+            ".tmp",
+            "Save committed; post-save diagnostics failed: ",
+            "Failed to Save: "
+          ],
+          "calls": [
+            "PlatformSafeMessage",
+            "System.Exception::get_Message",
+            "System.IDisposable::Dispose",
+            "System.IO.File::Create",
+            "System.IO.File::Delete",
+            "System.IO.File::Exists",
+            "System.IO.File::Move",
+            "System.IO.File::Replace",
+            "System.IO.FileStream::Flush",
+            "System.Runtime.Serialization.Formatters.Binary.BinaryFormatter::.ctor",
+            "System.Runtime.Serialization.Formatters.Binary.BinaryFormatter::Serialize",
+            "System.String::Concat",
+            "Unity.Profiling.ProfilerMarker::Auto",
+            "UnityEngine.Debug::LogWarning",
+            "UnityEngine.ISerializationCallbackReceiver::OnBeforeSerialize"
+          ]
+        },
+        {
+          "name": "ReadSaveFileFromStream",
+          "rva": 2051812,
+          "calls": [
+            "?::.ctor",
+            "ReadSaveFileFromStreamAdvanced"
+          ]
+        },
+        {
+          "name": "HashBytesToString",
+          "rva": 2051852,
+          "strings": [
+            "{0:x2}"
+          ],
+          "calls": [
+            "System.String::Concat",
+            "System.String::Format"
+          ]
+        },
+        {
+          "name": "GetFileLength",
+          "rva": 2051916,
+          "calls": [
+            "System.IO.File::Exists",
+            "System.IO.File::ReadAllBytes",
+            "System.String::IsNullOrEmpty"
+          ]
+        },
+        {
+          "name": "GenerateSHA256Hash",
+          "rva": 2051980,
+          "strings": [
+            "<null SaveFile object>",
+            "memory_stream",
+            "<failed to serialize SaveFile object>",
+            "<null or zero bytes read>",
+            "Error generating SHA256 hash for SaveFile object: ",
+            "<runtime error>"
+          ],
+          "calls": [
+            "GenerateSHA256Hash",
+            "System.IO.MemoryStream::.ctor",
+            "System.IO.MemoryStream::ToArray",
+            "System.Object::ToString",
+            "System.String::Concat",
+            "UnityEngine.Debug::LogError",
+            "WriteSaveToStream"
+          ]
+        },
+        {
+          "name": "GenerateSHA256HashFromFile",
+          "rva": 2052120,
+          "strings": [
+            "<null or empty filename>",
+            "<no such file>",
+            "<null or zero bytes read>",
+            "Error generating SHA256 hash for file: '",
+            "': ",
+            "<runtime error>"
+          ],
+          "calls": [
+            "GenerateSHA256Hash",
+            "System.IO.File::Exists",
+            "System.IO.File::ReadAllBytes",
+            "System.Object::ToString",
+            "System.String::Concat",
+            "System.String::IsNullOrEmpty",
+            "UnityEngine.Debug::LogError"
+          ]
+        },
+        {
+          "name": "GenerateSHA256Hash",
+          "rva": 2052260,
+          "strings": [
+            "<null stream>"
+          ],
+          "calls": [
+            "HashBytesToString",
+            "System.IO.Stream::Seek",
+            "System.IO.Stream::get_Position",
+            "System.Security.Cryptography.HashAlgorithm::ComputeHash",
+            "System.Security.Cryptography.SHA256Managed::.ctor"
+          ]
+        },
+        {
+          "name": "GenerateSHA256Hash",
+          "rva": 2052348,
+          "strings": [
+            "<null>",
+            "<zero length>"
+          ],
+          "calls": [
+            "HashBytesToString",
+            "System.Security.Cryptography.HashAlgorithm::ComputeHash",
+            "System.Security.Cryptography.SHA256Managed::.ctor"
+          ]
+        },
+        {
+          "name": "DebugDescribeFile",
+          "rva": 2052388,
+          "strings": [
+            "",
+            "{file: '",
+            "'",
+            ", length: ",
+            "b",
+            ", sha256: ",
+            "}"
+          ],
+          "calls": [
+            "GenerateSHA256HashFromFile",
+            "GetFileLength",
+            "System.Int64::ToString",
+            "System.String::Concat",
+            "UnityEngine.Debug::LogError"
+          ]
+        },
+        {
+          "name": "ReadSaveFileFromStreamAdvanced",
+          "rva": 2052544,
+          "strings": [
+            "Reading Save from Stream: deserialized null object! ",
+            "Failed to read file from stream! ",
+            ": "
+          ],
+          "calls": [
+            "?::.ctor",
+            "DebugDescribeFile",
+            "System.Object::ToString",
+            "System.Runtime.Serialization.Formatters.Binary.BinaryFormatter::.ctor",
+            "System.Runtime.Serialization.Formatters.Binary.BinaryFormatter::Deserialize",
+            "System.String::Concat",
+            "UnityEngine.Debug::LogError",
+            "UnityEngine.ISerializationCallbackReceiver::OnAfterDeserialize"
+          ]
+        },
+        {
+          "name": "ReadSaveFileFromFilename",
+          "rva": 2052708,
+          "calls": [
+            "?::.ctor",
+            "ReadSaveFileFromFilenameAdvanced"
+          ]
+        },
+        {
+          "name": "ReadSaveFileFromFilenameAdvanced",
+          "rva": 2052748,
+          "strings": [
+            "PATH",
+            "Error closing file: '",
+            "': ",
+            "loaded save, but savefile deserialized to null!",
+            "error saving file: "
+          ],
+          "calls": [
+            "?::.ctor",
+            "PlatformSafeMessage",
+            "ReadSaveFileFromStreamAdvanced",
+            "System.IO.File::Exists",
+            "System.IO.File::Open",
+            "System.IO.Stream::Close",
+            "System.Object::ToString",
+            "System.String::Concat",
+            "UnityEngine.Debug::Log",
+            "UnityEngine.Debug::LogError"
+          ]
+        },
+        {
+          "name": "PlatformSafeMessage",
+          "rva": 2053016,
+          "calls": [
+            "UnityEngine.Debug::LogError"
+          ]
+        },
+        {
+          "name": "MakeSaveBackupCopy",
+          "rva": 2053024,
+          "strings": [
+            "???",
+            "???",
+            "???",
+            ".gd",
+            "MakeSaveBackupCopy: wrote save backup '",
+            "'",
+            "error making save backup copy: '",
+            "'; filename='",
+            "', overwrite? ",
+            ": "
+          ],
+          "calls": [
+            "ConvertSaveFileTitleToSaveFilename",
+            "GetCurrentSaveSlotIndex",
+            "GetSaveSlotFilename",
+            "System.Boolean::ToString",
+            "System.IO.File::Copy",
+            "System.IO.File::Exists",
+            "System.Object::ToString",
+            "System.String::Concat",
+            "UnityEngine.Debug::Log",
+            "UnityEngine.Debug::LogError"
+          ]
+        },
+        {
+          "name": "CopyPreMigratedSaves",
+          "rva": 2053260,
+          "strings": [
+            ".restore",
+            "slot doesn't exist?? '",
+            "'"
+          ],
+          "calls": [
+            "GetCurrentSlots",
+            "System.IO.File::Copy",
+            "System.IO.File::Exists",
+            "System.String::Concat",
+            "UnityEngine.Application::get_persistentDataPath",
+            "UnityEngine.Debug::LogError"
+          ]
+        },
+        {
+          "name": "GetMostRecentAlphaSave",
+          "rva": 2053360,
+          "strings": [
+            "*"
+          ],
+          "calls": [
+            "?::.ctor",
+            "?::Add",
+            "?::get_Count",
+            "System.DateTime::op_GreaterThan",
+            "System.IO.Directory::GetFiles",
+            "System.IO.FileInfo::.ctor",
+            "System.IO.FileSystemInfo::get_LastWriteTime",
+            "System.IO.Path::GetFileName",
+            "System.IO.Path::GetFileNameWithoutExtension",
+            "System.String::Concat",
+            "UnityEngine.Application::get_persistentDataPath"
+          ]
+        },
+        {
+          "name": ".cctor",
+          "rva": 2053592,
+          "strings": [
+            "SFIO: Save Game to File",
+            "SFIO: Save Game to Stream",
+            "/savedGames.gd",
+            "/savedGames2.gd",
+            "/savedGamesDeepBackup.gd",
+            "/alpha",
+            "_savedGames.gd",
+            "/alpha",
+            "_savedGames2.gd",
+            "/alpha",
+            "_savedGamesDeepBackup.gd"
+          ],
+          "calls": [
+            "System.Int32::ToString",
+            "System.String::Concat",
+            "Unity.Profiling.ProfilerMarker::.ctor"
+          ]
+        }
+      ]
+    },
+    "SaveFile": {
+      "namespace": "",
+      "name": "SaveFile",
+      "fields": [
+        {
+          "name": "metaVars",
+          "type": "System.Collections.Generic.Dictionary`2<String, ItemSaveData>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "deliveredPurchases",
+          "type": "System.Collections.Generic.Dictionary`2<String, String>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "purchaseRecovery",
+          "type": "State",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "supportPurchases",
+          "type": "System.Collections.Generic.Dictionary`2<String, Record>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "customVars",
+          "type": "System.Collections.Generic.Dictionary`2<String, String>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "mainItems",
+          "type": "System.Collections.Generic.Dictionary`2<String, ItemSaveData>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "mainRanks",
+          "type": "System.Collections.Generic.List`1<RankSaveData>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "primaryMissions",
+          "type": "UnityEngine.Transform",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "dinoItems",
+          "type": "System.Collections.Generic.Dictionary`2<String, ItemSaveData>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "dinoRanks",
+          "type": "System.Collections.Generic.List`1<RankSaveData>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "beyondItems",
+          "type": "System.Collections.Generic.Dictionary`2<String, ItemSaveData>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "beyondRanks",
+          "type": "System.Collections.Generic.List`1<RankSaveData>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "beyondPrestigeItems",
+          "type": "System.Collections.Generic.Dictionary`2<String, ItemSaveData>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "beyondPresigeRanks",
+          "type": "System.Collections.Generic.List`1<RankSaveData>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "timers",
+          "type": "System.Collections.Generic.Dictionary`2<String, GameTimer>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "eventItems",
+          "type": "System.Collections.Generic.Dictionary`2<String, ItemSaveData>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "eventRanks",
+          "type": "System.Collections.Generic.List`1<RankSaveData>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "stateVars",
+          "type": "System.Collections.Generic.Dictionary`2<String, Int32>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                  False\nfdPrivateScope                             False\nfdPublic                                    True\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        }
+      ],
+      "methods": [
+        {
+          "name": ".ctor",
+          "rva": 2117544,
+          "calls": [
+            "?::.ctor",
+            "System.Object::.ctor"
+          ]
+        },
+        {
+          "name": ".ctor",
+          "rva": 2117740,
+          "strings": [
+            "SaveFile copy constructor: null savefile passed"
+          ],
+          "calls": [
+            ".ctor",
+            "?::.ctor",
+            "?::Add",
+            "?::GetEnumerator",
+            "?::MoveNext",
+            "?::get_Current",
+            "?::get_Key",
+            "?::get_Value",
+            "CopyGameTimerDictionary",
+            "CopyItemDictionary",
+            "CopyMissionsV2SaveData",
+            "CopyRankSaveList",
+            "System.IDisposable::Dispose",
+            "System.Object::.ctor",
+            "UnityEngine.Debug::LogError"
+          ]
+        },
+        {
+          "name": "BeforeSerializeEach",
+          "rva": 14116
+        },
+        {
+          "name": "AfterDeserializeEach",
+          "rva": 14116
+        },
+        {
+          "name": "BeforeSerializeEach",
+          "rva": 14116
+        },
+        {
+          "name": "AfterDeserializeEach",
+          "rva": 14116
+        },
+        {
+          "name": "BeforeSerializeEach",
+          "rva": 2118420,
+          "calls": [
+            "?::GetEnumerator",
+            "?::MoveNext",
+            "?::get_Current",
+            "?::get_Key",
+            "?::get_Value",
+            "DoBeforeSerialize",
+            "System.IDisposable::Dispose"
+          ]
+        },
+        {
+          "name": "AfterDeserializeEach",
+          "rva": 2118516,
+          "calls": [
+            "?::GetEnumerator",
+            "?::MoveNext",
+            "?::get_Current",
+            "?::get_Key",
+            "?::get_Value",
+            "DoAfterDeserialize",
+            "System.IDisposable::Dispose"
+          ]
+        },
+        {
+          "name": "OnBeforeSerialize",
+          "rva": 2118612,
+          "strings": [
+            "metaVars",
+            "dinoItems",
+            "dinoRanks",
+            "beyondItems",
+            "beyondRanks",
+            "timers",
+            "eventItems",
+            "eventRanks",
+            "mainItems",
+            "mainRanks"
+          ],
+          "calls": [
+            "BeforeSerializeEach"
+          ]
+        },
+        {
+          "name": "OnAfterDeserialize",
+          "rva": 2118796,
+          "strings": [
+            "metaVars",
+            "dinoItems",
+            "dinoRanks",
+            "beyondItems",
+            "beyondRanks",
+            "timers",
+            "eventItems",
+            "eventRanks",
+            "mainItems",
+            "mainRanks"
+          ],
+          "calls": [
+            "AfterDeserializeEach"
+          ]
+        }
+      ]
+    },
+    "SaveToJson": {
+      "namespace": "",
+      "name": "SaveToJson",
+      "fields": [
+        {
+          "name": "saveFile",
+          "type": "SaveFile",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        }
+      ],
+      "methods": [
+        {
+          "name": "SaveJSON",
+          "rva": 2162892,
+          "strings": [
+            "Try to deserialize slot ",
+            "ERROR:Could not deserialize file use backup",
+            "/savedMetaVars.json",
+            "/savedCustomVars.json",
+            "/savedDinoItem.json",
+            "/savedDinoRank.json",
+            "/savedBeyondItem.json",
+            "/savedBeyondRank.json",
+            "/savedTimers.json",
+            "Converting to JSON",
+            "explorer.exe",
+            "NO SAVE FOUND",
+            "Try to deserialize slot ",
+            "ERROR:Could not deserialize file use backup",
+            "/savedMetaVars2.json",
+            "/savedCustomVars2.json",
+            "/savedDinoItem2.json",
+            "/savedDinoRank2.json",
+            "/savedBeyondItem2.json",
+            "/savedBeyondRank2.json",
+            "/savedTimers2.json",
+            "Converting to JSON",
+            "NO SAVE FOUND"
+          ],
+          "calls": [
+            "CheckSaveFileSlotExists",
+            "GetSaveSlotFilename",
+            "Newtonsoft.Json.JsonConvert::SerializeObject",
+            "ReadSaveFileFromFilename",
+            "System.Diagnostics.Process::Start",
+            "System.IO.File::WriteAllText",
+            "System.Int32::ToString",
+            "System.String::Concat",
+            "UnityEngine.Application::get_persistentDataPath",
+            "UnityEngine.Debug::Log"
+          ]
+        },
+        {
+          "name": "LoadJSON",
+          "rva": 2163692,
+          "strings": [
+            "/savedGames.gd",
+            "Loading JSON data",
+            "/savedMetaVars.json",
+            "/savedMetaVars.json",
+            "/savedMetaVars.json",
+            "Missing MetaVars JSON",
+            "/savedCustomVars.json",
+            "/savedCustomVars.json",
+            "/savedCustomVars.json",
+            "Missing CustomVars JSON",
+            "/savedDinoItem.json",
+            "/savedDinoItem.json",
+            "/savedDinoItem.json",
+            "Missing DinoItem JSON",
+            "/savedDinoRank.json",
+            "/savedDinoRank.json",
+            "/savedDinoRank.json",
+            "Missing DinoRank JSON",
+            "/savedTimers.json",
+            "/savedTimers.json",
+            "/savedTimers.json",
+            "Missing Timer JSON",
+            "NO SAVE FOUND"
+          ],
+          "calls": [
+            "<token 2b000452>",
+            "<token 2b000453>",
+            "<token 2b000454>",
+            "<token 2b000455>",
+            "GetSaveSlotFilename",
+            "LoadJsonFile",
+            "System.IO.File::Delete",
+            "System.IO.File::Exists",
+            "System.String::Concat",
+            "UnityEngine.Application::get_persistentDataPath",
+            "UnityEngine.Debug::Log",
+            "WriteSaveToFilename"
+          ]
+        },
+        {
+          "name": "LoadJsonFile",
+          "rva": 2164240,
+          "calls": [
+            "System.IDisposable::Dispose",
+            "System.IO.StreamReader::.ctor",
+            "System.IO.TextReader::ReadToEnd"
+          ]
+        },
+        {
+          "name": ".ctor",
+          "rva": 12921,
+          "calls": [
+            "UnityEngine.MonoBehaviour::.ctor"
+          ]
+        }
+      ]
+    },
+    "CellToSingularity.Serializer": {
+      "namespace": "CellToSingularity",
+      "name": "Serializer",
+      "fields": [],
+      "methods": [
+        {
+          "name": "ToByteArray",
+          "rva": 2866564,
+          "strings": [
+            "ToByteArray",
+            "ToByteArray: failed to write save"
+          ],
+          "calls": [
+            "System.IDisposable::Dispose",
+            "System.IO.MemoryStream::.ctor",
+            "System.IO.MemoryStream::ToArray",
+            "UnityEngine.Debug::LogError",
+            "WriteSaveToStream"
+          ]
+        },
+        {
+          "name": "FromByteArray",
+          "rva": 2866648,
+          "strings": [
+            "FromByteArray"
+          ],
+          "calls": [
+            "ReadSaveFileFromStream",
+            "System.IDisposable::Dispose",
+            "System.IO.MemoryStream::.ctor",
+            "System.IO.Stream::Seek",
+            "System.IO.Stream::Write"
+          ]
+        }
+      ]
+    },
+    "Cells.SaveMagic.SaveFileMagic": {
+      "namespace": "Cells.SaveMagic",
+      "name": "SaveFileMagic",
+      "fields": [],
+      "methods": [
+        {
+          "name": "SaveJSON",
+          "rva": 2870348,
+          "calls": [
+            ".ctor",
+            "System.IO.File::WriteAllText",
+            "UnityEngine.JsonUtility::ToJson"
+          ]
+        },
+        {
+          "name": "LoadJSON",
+          "rva": 2870384,
+          "calls": [
+            "<token 2b0005b7>",
+            "System.IO.File::ReadAllText",
+            "ToSaveFile"
+          ]
+        },
+        {
+          "name": "DeepCopy",
+          "rva": 2870427,
+          "calls": [
+            ".ctor",
+            "<token 2b0005b7>",
+            "ToSaveFile",
+            "UnityEngine.JsonUtility::ToJson"
+          ]
+        },
+        {
+          "name": "Test",
+          "rva": 2870452,
+          "strings": [
+            ".json",
+            ".json",
+            ".json.GD",
+            "failed to save to ",
+            ".2.json"
+          ],
+          "calls": [
+            "LoadJSON",
+            "SaveJSON",
+            "System.String::Concat",
+            "UnityEngine.Debug::LogError",
+            "WriteSaveToFilename"
+          ]
+        }
+      ]
+    },
+    "Cells.SaveSystem.SaveFileUtil": {
+      "namespace": "Cells.SaveSystem",
+      "name": "SaveFileUtil",
+      "fields": [],
+      "methods": [
+        {
+          "name": "CopyGameTimer",
+          "rva": 2871412,
+          "calls": [
+            ".ctor"
+          ]
+        },
+        {
+          "name": "CopyGameTimerDictionary",
+          "rva": 2871448,
+          "calls": [
+            "?::.ctor",
+            "?::GetEnumerator",
+            "?::MoveNext",
+            "?::get_Current",
+            "?::get_Item",
+            "?::get_Keys",
+            "?::set_Item",
+            "CopyGameTimer"
+          ]
+        },
+        {
+          "name": "CopyMissionSaveData",
+          "rva": 2871556,
+          "calls": [
+            ".ctor"
+          ]
+        },
+        {
+          "name": "CopyRankSaveData",
+          "rva": 2871652,
+          "calls": [
+            ".ctor",
+            "CopyMissionSaveData"
+          ]
+        },
+        {
+          "name": "CopyRankSaveList",
+          "rva": 2871768,
+          "calls": [
+            "?::.ctor",
+            "?::Add",
+            "?::GetEnumerator",
+            "?::MoveNext",
+            "?::get_Current",
+            "CopyRankSaveData",
+            "System.IDisposable::Dispose"
+          ]
+        },
+        {
+          "name": "CopyItemSaveData",
+          "rva": 2871864,
+          "calls": [
+            ".ctor"
+          ]
+        },
+        {
+          "name": "CopyItemDictionary",
+          "rva": 2871880,
+          "calls": [
+            "?::.ctor",
+            "?::GetEnumerator",
+            "?::MoveNext",
+            "?::get_Current",
+            "?::get_Item",
+            "?::get_Keys",
+            "?::set_Item",
+            "CopyItemSaveData"
+          ]
+        },
+        {
+          "name": "CopyMissionsV2SaveData",
+          "rva": 2871988,
+          "calls": [
+            ".ctor",
+            "CopyUnitSaveDataV2"
+          ]
+        },
+        {
+          "name": "CopyUnitSaveDataV2",
+          "rva": 2872080,
+          "calls": [
+            ".ctor",
+            "CopyChapterSaveDataV2Array"
+          ]
+        },
+        {
+          "name": "CopyChapterSaveDataV2Array",
+          "rva": 2872264,
+          "calls": [
+            "CopyChapterSaveDataV2"
+          ]
+        },
+        {
+          "name": "CopyChapterSaveDataV2",
+          "rva": 2872317,
+          "calls": [
+            ".ctor",
+            "CopyMissionSaveDataV2Array"
+          ]
+        },
+        {
+          "name": "CopyMissionSaveDataV2Array",
+          "rva": 2872372,
+          "calls": [
+            "CopyMissionSaveDataV2"
+          ]
+        },
+        {
+          "name": "CopyMissionSaveDataV2",
+          "rva": 2872428,
+          "calls": [
+            ".ctor",
+            "CopyObjectiveSaveDataV2Array"
+          ]
+        },
+        {
+          "name": "CopyObjectiveSaveDataV2Array",
+          "rva": 2872516,
+          "calls": [
+            "CopyObjectiveSaveDataV2"
+          ]
+        },
+        {
+          "name": "CopyObjectiveSaveDataV2",
+          "rva": 2872572,
+          "calls": [
+            ".ctor"
+          ]
+        }
+      ]
+    },
+    "Discord.AchievementManager": {
+      "namespace": "Discord",
+      "name": "AchievementManager",
+      "fields": [
+        {
+          "name": "MethodsPtr",
+          "type": "IntPtr",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "MethodsStructure",
+          "type": "<sig 061c>",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        },
+        {
+          "name": "OnUserAchievementUpdate",
+          "type": "UnityEngine.Time",
+          "flags": "fdAssembly                                 False\nfdFamANDAssem                              False\nfdFamORAssem                               False\nfdFamily                                   False\nfdHasDefault                               False\nfdHasFieldMarshal                          False\nfdHasFieldRVA                              False\nfdInitOnly                                 False\nfdLiteral                                  False\nfdNotSerialized                            False\nfdPinvokeImpl                              False\nfdPrivate                                   True\nfdPrivateScope                             False\nfdPublic                                   False\nfdRTSpecialName                            False\nfdSpecialName                              False\nfdStatic                                   False\nfdUnknown1                                 False"
+        }
+      ],
+      "methods": [
+        {
+          "name": "get_Methods",
+          "rva": 2990338,
+          "calls": [
+            "System.Runtime.InteropServices.Marshal::PtrToStructure"
+          ]
+        },
+        {
+          "name": "add_OnUserAchievementUpdate",
+          "rva": 2990388,
+          "calls": [
+            "<token 2b000632>",
+            "System.Delegate::Combine"
+          ]
+        },
+        {
+          "name": "remove_OnUserAchievementUpdate",
+          "rva": 2990444,
+          "calls": [
+            "<token 2b000632>",
+            "System.Delegate::Remove"
+          ]
+        },
+        {
+          "name": ".ctor",
+          "rva": 2990500,
+          "calls": [
+            ".ctor",
+            "InitEvents",
+            "System.IntPtr::op_Equality",
+            "System.Object::.ctor"
+          ]
+        },
+        {
+          "name": "InitEvents",
+          "rva": 2990579,
+          "calls": [
+            ".ctor",
+            "<token 2b000633>"
+          ]
+        },
+        {
+          "name": "SetUserAchievementCallbackImpl",
+          "rva": 2990612,
+          "calls": [
+            "Invoke",
+            "System.Runtime.InteropServices.GCHandle::Free",
+            "System.Runtime.InteropServices.GCHandle::FromIntPtr",
+            "System.Runtime.InteropServices.GCHandle::get_Target"
+          ]
+        },
+        {
+          "name": "SetUserAchievement",
+          "rva": 2990660,
+          "calls": [
+            ".ctor",
+            "Invoke",
+            "System.Runtime.InteropServices.GCHandle::Alloc",
+            "System.Runtime.InteropServices.GCHandle::ToIntPtr",
+            "get_Methods"
+          ]
+        },
+        {
+          "name": "FetchUserAchievementsCallbackImpl",
+          "rva": 2990724,
+          "calls": [
+            "Invoke",
+            "System.Runtime.InteropServices.GCHandle::Free",
+            "System.Runtime.InteropServices.GCHandle::FromIntPtr",
+            "System.Runtime.InteropServices.GCHandle::get_Target"
+          ]
+        },
+        {
+          "name": "FetchUserAchievements",
+          "rva": 2990772,
+          "calls": [
+            ".ctor",
+            "Invoke",
+            "System.Runtime.InteropServices.GCHandle::Alloc",
+            "System.Runtime.InteropServices.GCHandle::ToIntPtr",
+            "get_Methods"
+          ]
+        },
+        {
+          "name": "CountUserAchievements",
+          "rva": 2990832,
+          "calls": [
+            "Invoke",
+            "get_Methods"
+          ]
+        },
+        {
+          "name": "GetUserAchievement",
+          "rva": 2990872,
+          "calls": [
+            ".ctor",
+            "Invoke",
+            "get_Methods"
+          ]
+        },
+        {
+          "name": "GetUserAchievementAt",
+          "rva": 2990932,
+          "calls": [
+            ".ctor",
+            "Invoke",
+            "get_Methods"
+          ]
+        },
+        {
+          "name": "OnUserAchievementUpdateImpl",
+          "rva": 2990992,
+          "calls": [
+            "Invoke",
+            "System.Runtime.InteropServices.GCHandle::FromIntPtr",
+            "System.Runtime.InteropServices.GCHandle::get_Target"
+          ]
+        }
+      ]
+    }
+  },
+  "user_strings": [
+    "achievement_beyond",
+    "First Reboot never done!",
+    "THIS IS SINGULARITY",
+    "https://play.google.com/store/apps/details?id=com.scriptoind.coinsim&referrer=utm_source%3Dcell_to_singularity%26utm_medium%3Dcross_promo%26utm_campaign%3Dciv_coin_flip",
+    "achievement_leopard",
+    "achievement_tiger",
+    "achievement_whale",
+    "achievement_white",
+    "achievement_hammer",
+    "Cell to Singularity",
+    "achievement_dinosaur",
+    "w_unlock",
+    "w_unlock_x",
+    "stat_doobers_unlocked",
+    "achievement_explore_fix",
+    "Alpha-Reboot-Feedback-Cells-",
+    "<size=120%><b>WE WANT TO HEAR FROM YOU!</b></size> \nThank you for participating in the Reality Reboot Open Alpha! We'd love to get your thoughts. \n\nYou can fill out a brief survey, send us a email, or join our Discord!",
+    " unlock: GameController is unavailable.",
+    " unlock after its garden loaded.",
+    "Unlock Zoom Limit",
+    "[Toggle Unlock Max Zoom - not in Beyond]",
+    "should unlock AND should lock! item=",
+    "unlocking: ",
+    "achievement_on_dry_land",
+    "steam",
+    "vo_unlock",
+    "stat_total_entropy_bits_on_reboot",
+    "stat_total_idea_bits_on_reboot",
+    "tech_singularity",
+    "k_real_singularity",
+    "stat_singularity_shard",
+    "If you watch enough videos you might get an achievement...MIGHT",
+    "FindAchievementOrNull: achievement found, but was null: '",
+    "FindAchievementOrNull: achievement not found: '",
+    "Achievement TYPE NOT FOUND: ",
+    "Achievement Key already used: ",
+    "achievement_first_life",
+    "achievement_building_blocks_of_life",
+    "achievement_road_to_humen",
+    "achievement_marching_land",
+    "achievement_first_human",
+    "achievement_first_tech",
+    "achievement_leave_ocean_floor",
+    "achievement_first_multicellular",
+    "achievement_first_money",
+    "achievement_survival",
+    "achievement_beyond_portal",
+    "achievement_moon",
+    "achievement_earth",
+    "achievement_thinking",
+    "achievement_unlock_ideas",
+    "achievement_philosophy",
+    "achievement_empire",
+    "achievement_singularity",
+    "achievement_tut_life",
+    "achievement_tut_saves",
+    "achievement_tut_store",
+    "achievement_tut_dna",
+    "achievement_tut_darwin",
+    "achievement_tut_timeflux_trigger",
+    "achievement_tut_dashboard_trigger",
+    "achievement_tut_garden_trigger",
+    "achievement_photo_booth",
+    "achievement_reward",
+    "achievement_future_explore",
+    "achievement_lunar_base",
+    "achievement_hello_mars",
+    "achievement_hello_mars_2",
+    "achievement_hello_android",
+    "achievement_hello_cyborg",
+    "achievement_soup",
+    "achievement_ai",
+    "achievement_mind_upload",
+    "achievement_self_assembly",
+    "achievement_reality_machine",
+    "achievement_terraform",
+    "achievement_dino_reset",
+    "achievement_shark_week",
+    "ach_second_singularity",
+    "ach_steam_desc",
+    "sprites/ach/ach_steam",
+    "ach_first_reboot",
+    "sprites/ach/ach_reboot",
+    "achievement_elite",
+    "achievement_exosphere",
+    "ac_singularity_1",
+    "ac_singularity_2",
+    "ac_singularity_3",
+    "ac_singularity_4",
+    "ac_singularity_5",
+    "achievement_armillary",
+    "achievement_bigfoot",
+    "achievement_pi_day",
+    "ach_reboot_beta",
+    "tech_steam_engine",
+    "achievement_ancient_aliens",
+    "achievement_big_ben",
+    "achievement_choo_choo",
+    "achievement_king_beast",
+    "achievement_dolphins",
+    "achievement_fossil",
+    "achievement_galapagos",
+    "achievement_tropical",
+    "achievement_dabbing_ape",
+    "Achievements: DB is missing.",
+    "Achievements: Could not find ItemInfo for key '",
+    "Achievements: Steam key missing; cannot unlock.",
+    "Achievements: Steam not initialized; cannot unlock.",
+    "AchievementIdMap",
+    "PlatformAchievements: Could not load Resources/AchievementIdMap.asset",
+    "TriggerAchievement",
+    "reboot_num",
+    "Unlock",
+    "Analytics - LogGotRebootPrize: ",
+    "reboot_",
+    "unlock_achievement",
+    "achievement_id",
+    "Reboot",
+    "computerReboot",
+    "ui/UIRebootConfirmation",
+    "w_reboot_sim",
+    "You can now reboot the simulation at will, upgrading its power and progressing deeper into evolution itself. The more we do it, the faster we'll be able to reach the Singularity\n\nFor now, I recommend reaching at least 33 Entrobits by generating entropy, before attempting the next simulation reboot!",
+    "w_reboot",
+    "stat_last_reboot_garden_levels_primordial",
+    "stat_last_reboot_garden_income_primordial",
+    "stat_last_reboot_garden_levels_ocean",
+    "stat_last_reboot_garden_income_ocean",
+    "stat_last_reboot_garden_levels_land",
+    "stat_last_reboot_garden_income_land",
+    "stat_last_reboot_garden_levels_ancient",
+    "stat_last_reboot_garden_income_ancient",
+    "stat_last_reboot_garden_levels_modern",
+    "stat_last_reboot_garden_income_modern",
+    "stat_last_reboot_garden_levels_future",
+    "stat_last_reboot_garden_income_future",
+    "Mode: {0} {1}\nReboot Persona: {2}\nBoost {3}\nTaps/Second: {4}\nMax Rounds: {5}",
+    "Fast Primary Reboot is not configured on Tuning UI.",
+    "Fast Primary Reboot did not reach the requested state.",
+    "idea_compiler_unlock",
+    "idea_compiler_unlock_body",
+    "a_nanobot_unlock_key",
+    "+ Solar Garden: Starting orbit points of Sedna and Hale Bopp comets. Heilospheare not active until unlocked on tree.",
+    "+ Achievement text added for the constellations",
+    "+ To enter the beyond. You need to first unlock singularity and then look for the galaxy ghost in the main simulation at the bottom of the tree.",
+    "+ Achievements add for all major generators. Each of the 12 Constellations unlocked gives an Achievement.",
+    "- Tree background reveal as you unlock node",
+    "- Background music add to planets unlock sequences.",
+    "-Adjusted Rare card unlocking criteria.",
+    "-Added constellation art for when a constellation is unlocked.",
+    "-Unlocked Constellation Pieces should be selectable again.",
+    "steamid",
+    "https://events.appsflyer.com/v1.0/c2s/first_open/app/steam/",
+    "https://sandbox-events.appsflyer.com/v1.0/c2s/first_open/app/steam/",
+    "https://events.appsflyer.com/v1.0/c2s/session/app/steam/",
+    "https://sandbox-events.appsflyer.com/v1.0/c2s/session/app/steam/",
+    "https://events.appsflyer.com/v1.0/c2s/inapp/app/steam/",
+    "https://sandbox-events.appsflyer.com/v1.0/c2s/inapp/app/steam/",
+    "Valve/Steam HTTP Client 1.0 (",
+    "d_unlocks",
+    "Reboot Progress",
+    "a_time_token_unlock",
+    "unlockRealityEngine",
+    "Granted Pi Day Achievement",
+    "a_darwinium_drip_unlock",
+    "BeforeRealityRebootSaveConversion.gd",
+    "BeforeRealityRebootSaveConversion",
+    "Error creating save backup before Reality Reboot Save Conversion!",
+    "store_icon_reboot_reward_2",
+    "[RealityRebootSavePatcher] Error during FetchAndApplySave: {0}",
+    "Reboot Conversion - Start Round",
+    "Reboot Conversion - Cleanup",
+    "w_reboot_autobuy_success",
+    "d_unlock_1",
+    "d_unlock_8",
+    "d_unlock_3",
+    "d_unlock_4",
+    "d_unlock_5",
+    "d_unlock_6",
+    "d_unlock_2",
+    "d_unlock_9",
+    "d_unlock_10",
+    "d_unlock_11",
+    "d_unlock_12",
+    "log_singularity",
+    "\nSteamID: ",
+    "re_first_reboot_started",
+    "re_second_reboot_nudge",
+    "failed to get steam user id: ",
+    "AchievementThud",
+    "/purchases_reboot_",
+    "Wow you unlocked nanobots",
+    "IsTechUnlocked(ItemInfo): null info argument",
+    "garden/GardenSingularity",
+    "achievement_turtle",
+    "achievement_crocodillians",
+    "achievement_lizards",
+    "achievement_snakes",
+    "achievement_paleognathae",
+    "achievement_anseriformes",
+    "achievement_galliformes",
+    "achievement_neoaves",
+    "achievement_glires",
+    "achievement_marsupials",
+    "achievement_caniformes",
+    "achievement_monotremes",
+    "achievement_ungulates",
+    "achievement_apes",
+    "achievement_feliformes",
+    "ui/UINewLifeSingularity",
+    "ui/UINewLifeSingularityCrash",
+    "audio/sfx/computerReboot",
+    "Reality_Simulation_Level_Node_Unlock_Appear",
+    "bgmTerminusUnlock",
+    "terminusUnlock1",
+    "ui/UIMajorGlitchUnlock",
+    "https://celltosingularity.com/live/mania/maniaboard.png",
+    "Unlocks the ability to predict new futures.",
+    "terminusUnlock2",
+    "evolution_unlocked",
+    "simulation_rebooted",
+    "reboot_number",
+    "RefreshSemblenceRebootSuggestion",
+    "com.computerlunch.cellstosingularity.150gem",
+    "com.computerlunch.cellstosingularity.300gem",
+    "com.computerlunch.cellstosingularity.250gem",
+    "com.computerlunch.cellstosingularity.800gem",
+    "com.computerlunch.cellstosingularity.12000gem",
+    "com.computerlunch.cellstosingularity.donor",
+    "a_neutrino_relic_unlock",
+    "w_unlocked_prereq",
+    "store_icon_reboot_reward_1",
+    "achievement_replicator",
+    "achievement_culture",
+    "achievement_industrial_revolution",
+    "achievement_production",
+    "achievement_tut_simlevel_trigger",
+    "reboot_simulation",
+    "achievement_constellation",
+    "stat_first_reboot_prize_claimed",
+    "model/singularity_age",
+    "a_darwinium_drip_unlock_title",
+    "No unlock mission group for ",
+    "w_unlock_daily_mutation",
+    "IconAchievementSheet",
+    "Assets/Editor/LegacySpriteSources/IconAchievementSheet.png",
+    "IconAchievementSheet2",
+    "Assets/Editor/LegacySpriteSources/IconAchievementSheet2.png",
+    "Achievements",
+    "SharedAchievements",
+    "UNLOCK",
+    "unlockedEpic",
+    "unlockedRare",
+    "beyond achievements",
+    " constellations unlocked",
+    "unlockableReality: not a UIRealitySectionExpander: ",
+    ": no unlockable target found!",
+    "failed to find megaresetunlocker's ascension hud!",
+    "megaresetunlocker: found non-AscensionUI hud ",
+    "Unlocked",
+    "MegaResetUnlocker::ForceSyncState null instance!",
+    "sprites/uiNobake/singularity_shard",
+    "Ryan Says: Steamworks instance found, so like, I'm going to make a steam screenshot",
+    "Steam is not initialized yet.",
+    "Steam returned an invalid authentication ticket.",
+    "[SteamStore] Steam account linking timed out; will retry.",
+    "reboot",
+    "=> Steam account unlinked successfully",
+    "=> Steam account unlink failed ",
+    "Steam ticket failed: ",
+    "[SteamStore] Steam account link failed (",
+    "[SteamStore] Steam account linked.",
+    "https://celltosingularity.com/privacy-policy/",
+    "horizon_holder_unlocked_",
+    "Boosts your simulation by predicting possible futures.\n\nLevel up predictions to increase their bonuses. When a prediction reaches its maximum level, you can refine it. Refining resets that prediction’s level and bonus, but unlocks more levels so you can build up an even stronger bonus.",
+    "Unlock ",
+    "A new Matrix is available to claim. Claim it to unlock more Predictions.",
+    "No Prediction is currently researching. Select an unlocked Prediction to start or resume research and keep improving your bonuses.",
+    "w_reboot_suggestion_button",
+    "Reboot Simulation",
+    "GrantLegacyNanobotAchievement",
+    "Grant achievement",
+    "d_reboot",
+    "tut_second_reboot_body",
+    "nodes/Semblance Phases/Singularity Phase 0",
+    "nodes/Semblance Phases/Singularity_Phase 1",
+    "nodes/Semblance Phases/Singularity_Phase 2",
+    "nodes/Semblance Phases/Singularity_Phase 3",
+    "nodes/Semblance Phases/Singularity_Phase 4",
+    "nodes/Semblance Phases/Singularity_Phase 5",
+    "Timed out waiting for achievement UI before showing ",
+    "New Node Unlocked!",
+    "SteamPurchaser",
+    "[SteamStore] Catalog request timed out; retrying after backoff.",
+    "[SteamStore] Catalog ready: ",
+    "[SteamStore] Catalog failed (",
+    "Steam authentication is still loading. Please try again shortly.",
+    "Steam",
+    "ProcessPurchaseSteam Start",
+    "Cannot resolve purchased Steam offer: ",
+    "ProcessPurchaseSteam: "
+  ]
+}

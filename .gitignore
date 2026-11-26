@@ -1,0 +1,27 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# --- Local machine config (paths to the installed game / save dir) ---
+config/local.json
+
+# --- Personal save snapshots & machine scan output (regenerated locally) ---
+data/snapshots/
+data/survey/*.json
+data/reference_saves/*
+!data/reference_saves/.gitkeep
+
+# --- Scraped raw Steam HTML (regenerated from the public achievements page) ---
+references/*.html
+
+# --- Compiled plugin binary (rebuilt via tools/mod/build_plugin.ps1) ---
+tools/mod/**/bin/
+
+# --- Logs / temp ---
+*.log
+*.log.bak
+*.tmp
+captures/
